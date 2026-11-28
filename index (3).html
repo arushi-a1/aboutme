@@ -1,0 +1,1013 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Arushi Agarwal</title>
+<meta name="description" content="Arushi Agarwal studies computer science at the University of Washington and works on ML research, distributed systems and AI tools.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://arushi-a1.github.io/aboutme/">
+<meta property="og:title" content="Arushi Agarwal">
+<meta property="og:description" content="Computer science at the University of Washington. Research, systems and the things I build.">
+<meta property="og:image" content="https://arushi-a1.github.io/aboutme/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Arushi Agarwal written across fogged glass">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#1C130D">
+<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" as="image" href="main.webp" imagesrcset="main-1200.webp 1200w, main.webp 2000w" imagesizes="100vw">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+/* VOICE: bold, warm, alive; photos carry the personality.
+   IDEA: one day with Arushi, from a humid beach morning to a quiet café night.
+   PICTURE: her name on fogged glass, a framed portrait, prints you can toss and flip, a signature at the end.
+   COLOUR and TYPE: afternoon #1C130D, golden #2A1A0C, merlot #2A0F14, night #0D1017, cream ink, coral accent; Inter Tight 900 + Instrument Serif italic.
+   LAYOUT: full-bleed pinned scenes, a narrow column for the few words; a second view for thoughts. */
+:root{--ink:#F2E6D3;--soft:#B9A893;--line:rgba(242,230,211,.14);--acc:#EF8E6E;--bg:#120D0B}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;background:#120D0B}
+html.lenis,html.lenis body{height:auto}.lenis.lenis-smooth{scroll-behavior:auto!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 "Inter Tight",system-ui,sans-serif;overflow-x:clip;transition:background-color 1.2s ease}
+body[data-tone=merlot]{--bg:#2A0F14}
+body[data-tone=moss]{--bg:#111A12}
+body[data-tone=afternoon]{--bg:#1C130D}
+body[data-tone=golden]{--bg:#2A1A0C}
+body[data-tone=night]{--bg:#0D1017}
+body::after{content:"";position:fixed;inset:0;pointer-events:none;z-index:50;opacity:.07;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+a{color:inherit;text-underline-offset:4px;text-decoration-thickness:1px}
+a:hover{color:var(--acc)}
+a:focus-visible,button:focus-visible{outline:2px solid var(--acc);outline-offset:4px;border-radius:4px}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-style:italic;font-weight:400}
+.col{max-width:720px;margin:0 auto;padding:0 24px}
+.pin{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden}
+h2{margin:0 0 36px;font-family:"Instrument Serif",Georgia,serif;font-weight:400;font-size:clamp(44px,6.5vw,72px);line-height:1.02}
+.rise{opacity:0;transform:translateY(24px);transition:opacity 1s ease,transform 1s ease}
+.rise.in{opacity:1;transform:none}
+.ph{width:100%;height:100%;display:flex;align-items:center;justify-content:center;text-align:center;font-size:13px;color:rgba(255,255,255,.75);padding:12px;background:linear-gradient(160deg,#8A5A44,#3E2A22 70%)}
+.ph.b{background:linear-gradient(160deg,#6E7A58,#2C3324 70%)}
+.ph.c{background:linear-gradient(160deg,#9A4F4F,#3A1C20 70%)}
+.ph.d{background:linear-gradient(160deg,#B08A5E,#4A3626 70%)}
+
+nav{position:fixed;inset:0 0 auto;z-index:20;display:flex;justify-content:space-between;align-items:center;padding:14px 24px;font-size:15px}
+nav .home{font-family:"Instrument Serif",serif;font-style:italic;font-size:22px;text-decoration:none;min-height:44px;display:inline-flex;align-items:center}
+nav .links{display:flex;gap:22px}
+nav .links a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center;color:var(--soft)}
+nav .links a:hover,nav .links a.on{color:var(--ink)}
+
+/* landing */
+.land{height:470vh;position:relative}
+.land .anchor{position:absolute;top:70%;left:0}
+.land .photo{position:absolute;inset:0;transform-origin:0 0;will-change:transform}
+.land .photo img{transform-origin:0 0;will-change:transform,filter}
+.frame{position:absolute;left:0;top:0;opacity:0;visibility:hidden}
+.frame svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible;filter:drop-shadow(0 30px 40px rgba(0,0,0,.5))}
+.frame img{position:absolute;inset:var(--fp,26px);width:calc(100% - var(--fp,26px)*2);height:calc(100% - var(--fp,26px)*2);object-fit:cover;object-position:47% 40%;border-radius:10px;display:block}
+.land .photo.framed::after{opacity:0}
+.land .photo::after{transition:opacity .4s}
+.aboutme{position:absolute;left:58vw;right:6vw;top:50%;transform:translateY(-50%);opacity:0;visibility:hidden}
+.ab-k{margin:0 0 14px;color:var(--acc);font-size:clamp(26px,2.6vw,34px);line-height:1}
+.ab-t{margin:0;max-width:560px;font-size:clamp(19px,1.9vw,25px);line-height:1.55}
+@media (max-width:820px){.aboutme{left:24px;right:24px;transform:none}}
+.land .photo img{position:absolute;left:0;top:0;display:block;max-width:none}
+.land .photo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(18,13,11,.55),transparent 38%)}
+.land .mw{position:absolute;inset:0;animation:enter 1.6s cubic-bezier(.2,.7,.2,1) backwards}
+@keyframes enter{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.land .mw{mix-blend-mode:multiply}
+.land .mask{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(ellipse at 50% 45%,#2A1912,#120D0B 70%);transform-origin:50% 50%}
+.land .word{color:#fff;font-weight:900;font-size:min(27vw,42vh);line-height:1;letter-spacing:-.02em;white-space:nowrap}
+.glow{position:absolute;inset:0;pointer-events:none;mix-blend-mode:screen;background:radial-gradient(circle 34vmax at var(--mx,50%) var(--my,45%),rgba(239,142,110,.22),rgba(239,142,110,.06) 45%,transparent 70%);transition:background .2s}
+.glow.drift{animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{0%{--mx:30%;--my:40%}100%{--mx:70%;--my:55%}}
+@property --mx{syntax:"<percentage>";inherits:true;initial-value:50%}
+@property --my{syntax:"<percentage>";inherits:true;initial-value:45%}
+.stack{display:flex;flex-direction:column;align-items:center;gap:min(2.4vw,3.6vh)}
+.solid{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;pointer-events:none;animation:enter 1.6s .3s cubic-bezier(.2,.7,.2,1) backwards}
+.solid .sur{color:#FBF3E6}
+.sur{color:#fff;font-weight:900;font-size:min(5.6vw,8.6vh);line-height:1;white-space:nowrap}
+.clock{position:absolute;left:27%;top:54%;width:min(74vh,44vw);height:min(74vh,44vw);transform:translate(-50%,-50%);color:var(--ink);opacity:.2;pointer-events:none}
+.pile{position:absolute;top:0;bottom:0;left:50%;right:0;display:flex;align-items:center;justify-content:center;padding-top:6vh}
+@media (max-width:820px){.clock{left:50%;top:55%;width:150vw;height:150vw;opacity:.14}.pile{left:0}}
+.clock .hand{transform-origin:200px 200px;transition:transform .15s linear}
+.land .sub{position:absolute;left:0;right:0;bottom:12vh;text-align:center;color:var(--soft);font-size:clamp(15px,1.6vw,18px);letter-spacing:.01em;will-change:opacity}
+.land .cue{position:absolute;bottom:4vh;left:50%;transform:translateX(-50%);width:1px;height:44px;background:var(--soft);animation:drip 2s ease-in-out infinite;transform-origin:top}
+@keyframes drip{0%{transform:translateX(-50%) scaleY(0)}50%{transform:translateX(-50%) scaleY(1)}100%{transform:translateX(-50%) scaleY(0)}}
+.land .hello{position:absolute;left:max(5vw,24px);bottom:9vh;margin:0;font-size:clamp(40px,7vw,96px);line-height:1;color:#FBF3E6;opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s;text-shadow:0 2px 30px rgba(0,0,0,.35)}
+.land .hello.on{opacity:1;transform:none}
+
+/* work */
+.work{padding:clamp(140px,22vh,220px) 0}
+.list{border-top:1px solid var(--line)}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 24px;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.item b{font-weight:600;font-size:18px}
+.item em{font-style:normal;font-size:14px;color:var(--soft);white-space:nowrap}
+.item span{grid-column:1/-1;color:var(--soft)}
+a.item:hover b{color:var(--acc)}
+.sub{margin:56px 0 12px;font-size:14px;color:var(--soft)}
+.also{margin:40px 0 0;color:var(--soft);font-size:15px}
+
+/* prints */
+.prints{height:calc(var(--n) * 90vh + 60vh)}
+.prints .pin{display:flex;align-items:center;justify-content:center}
+.prints h2{position:absolute;top:clamp(70px,11vh,110px);left:0;right:0;text-align:center;margin:0}
+.print{position:absolute;margin:0;background:#F4EADB;padding:14px 14px 16px;box-shadow:0 30px 60px rgba(0,0,0,.45);will-change:transform}
+.print .ph{width:min(62vw,360px);aspect-ratio:4/5;height:auto}
+.print img{display:block;width:min(62vw,360px);aspect-ratio:4/5;height:auto;object-fit:cover}
+.print figcaption{margin-top:10px;text-align:center;font-family:"Instrument Serif",serif;font-style:italic;font-size:22px;color:#3A2A22}
+.count{position:absolute;bottom:28px;left:0;right:0;text-align:center;font-size:13px;color:var(--soft)}
+
+/* say hi */
+.bye{text-align:center;padding:clamp(140px,22vh,220px) 0 56px}
+.bye h2{font-size:clamp(64px,12vw,136px);margin-bottom:32px}
+.bye h2 .serif{color:var(--acc)}
+.links2{display:flex;justify-content:center;flex-wrap:wrap;gap:12px}
+.links2 a{min-height:48px;display:inline-flex;align-items:center;padding:0 22px;border-radius:999px;border:1px solid var(--line);text-decoration:none}
+.links2 a:hover{border-color:var(--acc)}
+footer{margin-top:120px;font-size:13px;color:var(--soft)}
+
+/* thoughts view */
+#thoughts{display:none;min-height:100vh;padding:clamp(140px,22vh,200px) 0 96px}
+body.t #thoughts{display:block}
+body.t #main{display:none}
+#thoughts h1{margin:0 0 16px;font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(64px,11vw,128px);line-height:.95}
+#thoughts .intro{margin:0 0 56px;color:var(--soft);font-size:19px;max-width:520px}
+.post{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 24px;padding:24px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.post b{font-family:"Instrument Serif",serif;font-weight:400;font-size:28px;line-height:1.15}
+.post em{font-style:normal;font-size:14px;color:var(--soft);white-space:nowrap}
+.post span{grid-column:1/-1;color:var(--soft)}
+.empty{border:1px dashed var(--line);border-radius:14px;padding:40px 28px;text-align:center;color:var(--soft)}
+.empty .serif{display:block;font-size:30px;color:var(--ink);margin-bottom:6px}
+
+nav .links a{white-space:nowrap}
+@media (max-width:600px){nav{padding:10px 16px}nav .links{gap:12px;font-size:13px}nav .home{font-size:20px}#nAbout{display:none}}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .prints{height:auto}
+  .land{height:220vh}
+  .pin{position:relative;height:100vh;overflow:hidden}
+  .land .pin{position:sticky;top:0}
+  .prints .pin{position:static;height:auto;overflow:visible;flex-wrap:wrap;gap:24px;padding:160px 24px 80px}
+  .print{position:static;transform:none!important}
+  .pile{position:static;display:contents}
+  .clock{display:none}
+  .count,.land .cue{display:none}
+  .land .mw{animation:none}
+  .rise{opacity:1;transform:none}
+}
+
+/* fogged-window landing */
+.land canvas.fog{position:absolute;inset:0;width:100%;height:100%;touch-action:pan-y;cursor:crosshair;z-index:2}
+.land .name{position:absolute;inset:0;margin:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:min(2vw,3vh);pointer-events:none;z-index:3;font-family:"Inter Tight",sans-serif}
+.land .first{font-weight:900;font-size:min(25vw,40vh);line-height:.9;letter-spacing:-.035em;color:#3D2014}
+.land .last{font-weight:900;font-size:min(5.2vw,8vh);line-height:1;color:#3D2014;white-space:nowrap}
+.ch{display:inline-block;will-change:transform,opacity,filter}
+.land .hint{position:absolute;left:0;right:0;bottom:5vh;margin:0;text-align:center;font-size:14px;color:rgba(61,32,20,.75);pointer-events:none;transition:opacity .4s;z-index:3}
+.land .hello{z-index:4}.land .frame{z-index:5}.land .aboutme{z-index:5}
+body.bright nav .home,body.bright nav .links a{color:#3D2014}
+body.bright::after{opacity:.03}
+.nogl .land canvas.fog{display:none}
+body.loading .land .pin{background:#E6EAE4}
+.land canvas.fog{transition:opacity .9s ease}
+.land .photo{transition:opacity .2s ease .95s}
+body.loading .land .photo,body.loading .land canvas.fog,body.loading .land .hint{opacity:0}
+
+/* ===== experience layer ===== */
+/* sound toggle */
+.snd{position:fixed;right:18px;bottom:18px;z-index:30;width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(18,13,11,.35);backdrop-filter:blur(6px);color:var(--ink);display:grid;place-items:center;cursor:pointer;padding:0}
+.snd svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.snd svg path:first-child{fill:currentColor;stroke:none}
+.snd .w1,.snd .w2{opacity:.25;transition:opacity .3s}
+.snd[aria-pressed=true] .w1,.snd[aria-pressed=true] .w2{opacity:1}
+body.bright .snd{color:#3D2014;border-color:rgba(61,32,20,.25);background:rgba(255,255,255,.35)}
+/* work previews */
+.pv{position:fixed;left:0;top:0;z-index:40;width:240px;border-radius:14px;overflow:hidden;pointer-events:none;opacity:0;transform:scale(.9) rotate(-3deg);transition:opacity .25s,transform .35s cubic-bezier(.2,.8,.2,1);box-shadow:0 24px 50px rgba(0,0,0,.45)}
+.pv.on{opacity:1;transform:none}
+.pv-art{height:150px;display:grid;place-items:center;background:linear-gradient(150deg,#EF8E6E,#B9553A)}
+.pv-art svg{width:120px;height:96px;fill:none;stroke:#FFF4E6;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.pv-art svg .dash{stroke-dasharray:4 5;animation:march 1.2s linear infinite}
+@keyframes march{to{stroke-dashoffset:-18}}
+.pv-t{display:block;padding:10px 14px;background:#F6EBDA;color:#3D2014;font-size:13px;font-weight:500}
+/* letters and words */
+[data-split] .ch{display:inline-block;opacity:0;transform:translate(var(--dx),var(--dy)) rotate(var(--dr)) scale(.6);filter:blur(6px);transition:opacity .7s ease var(--d),transform 1s cubic-bezier(.2,.8,.2,1) var(--d),filter .8s ease var(--d)}
+[data-split].in .ch{opacity:1;transform:translate(var(--lx,0px),var(--ly,0px)) rotate(var(--lr,0deg));filter:none}
+[data-split].in.settled .ch{transition:transform .35s ease-out}
+[data-words] .wd{display:inline-block;opacity:0;transform:translateY(14px);transition:opacity .6s ease var(--d),transform .7s cubic-bezier(.2,.8,.2,1) var(--d)}
+[data-words].in .wd{opacity:1;transform:none}
+/* ending */
+.copy{font:inherit;min-height:48px;display:inline-flex;align-items:center;gap:6px;padding:0 22px;border-radius:999px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.copy:hover{border-color:var(--acc)}
+.copy span{color:var(--soft)}
+/* page veil */
+.veil{position:fixed;inset:0;z-index:70;pointer-events:none;opacity:0;backdrop-filter:blur(22px);-webkit-backdrop-filter:blur(22px);background:rgba(226,232,228,.55);transition:opacity .45s ease}
+.veil.on{opacity:1;pointer-events:auto}
+.toast{position:fixed;left:50%;bottom:24px;z-index:65;transform:translate(-50%,20px);padding:10px 18px;border-radius:999px;background:#F6EBDA;color:#3D2014;font-size:14px;opacity:0;transition:opacity .3s,transform .3s;pointer-events:none}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media (prefers-reduced-motion:reduce){
+  [data-split] .ch,[data-words] .wd{opacity:1!important;transform:none!important;filter:none!important;transition:none}
+  .pv-art svg .dash{animation:none}
+}
+
+/* link hovers */
+nav .links a,.also a,.case .go{text-decoration:none;background-image:linear-gradient(currentColor,currentColor);background-repeat:no-repeat;background-position:0 calc(100% - 10px);background-size:0 1px;transition:background-size .35s ease,color .25s}
+.also a,.case .go{background-position:0 100%}
+nav .links a:hover,.also a:hover,.case .go:hover{background-size:100% 1px}
+.links2 a,.copy{transition:transform .3s cubic-bezier(.2,.8,.2,1),border-color .25s}
+/* work items as buttons */
+button.item{width:100%;font:inherit;color:inherit;background:none;border:0;border-bottom:1px solid var(--line);text-align:left;cursor:pointer;position:relative;padding-right:36px}
+button.item:hover b{color:var(--acc)}
+.item .more{position:absolute;right:4px;top:22px;font-style:normal;font-size:20px;line-height:1;color:var(--soft);transition:transform .3s,color .3s}
+button.item:hover .more{transform:rotate(90deg);color:var(--acc)}
+/* case study */
+.case{width:min(640px,92vw);max-height:86vh;overflow:auto;padding:44px 40px 36px;border:1px solid var(--line);border-radius:20px;background:#1E1511;color:var(--ink);box-shadow:0 40px 90px rgba(0,0,0,.6)}
+.case[open]{animation:caseIn .45s cubic-bezier(.2,.8,.2,1)}
+@keyframes caseIn{from{opacity:0;transform:translateY(18px) scale(.97)}to{opacity:1;transform:none}}
+.case::backdrop{background:rgba(10,7,5,.62);backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.case .x{position:absolute;top:14px;right:14px;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:none;color:var(--soft);font:inherit;font-size:14px;cursor:pointer}
+.case .x:hover{color:var(--ink);border-color:var(--acc)}
+.case .k{margin:0 0 6px;color:var(--acc);font-size:14px}
+.case h3{margin:0 0 24px;font-family:"Instrument Serif",serif;font-weight:400;font-size:clamp(34px,5vw,48px);line-height:1.05}
+.case h4{margin:22px 0 6px;font-size:13px;font-weight:600;color:var(--soft)}
+.case p{margin:0;line-height:1.6}
+.case .tags{margin-top:26px;font-size:14px;color:var(--soft)}
+.case .go{display:inline-flex;align-items:center;min-height:44px;margin-top:10px;color:var(--ink)}
+.case .go[hidden]{display:none}
+@media (prefers-reduced-motion:reduce){.case[open]{animation:none}}
+</style>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
+</head>
+<body data-tone="afternoon" class="loading">
+
+<nav aria-label="Main">
+  <a href="#top" class="home">arushi</a>
+  <div class="links"><a href="#about" id="nAbout">about</a><a href="#work" id="nWork">work</a><a href="#prints" id="nOff">off the clock</a><a href="#thoughts" id="nThoughts">thoughts</a><a href="#say-hi" id="nHi">say hi</a></div>
+  <button class="snd" id="snd" type="button" aria-pressed="false" aria-label="Ambient sound"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9H4z"/><path class="w1" d="M16 9.5a3.5 3.5 0 0 1 0 5"/><path class="w2" d="M18.5 7a7 7 0 0 1 0 10"/></svg></button>
+</nav>
+<div class="pv" id="pv" aria-hidden="true"><div class="pv-art" id="pvA"></div><span class="pv-t" id="pvT"></span></div>
+<div class="veil" id="veil" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<dialog class="case" id="case" aria-labelledby="caseTitle" data-lenis-prevent>
+  <button type="button" class="x" id="caseX" aria-label="Close">Close</button>
+  <p class="k" id="caseK"></p>
+  <h3 id="caseTitle"></h3>
+  <div id="caseBody"></div>
+  <p class="tags" id="caseTags"></p>
+  <a class="go" id="caseGo" href="#" target="_blank" rel="noopener">View the code ↗</a>
+</dialog>
+
+<main id="main">
+  <section class="land zone" id="top" data-tone="afternoon" aria-label="Arushi Agarwal">
+    <div class="pin">
+      <div class="photo" id="photo"><img src="main.jpg" srcset="main-1200.webp 1200w, main.webp 2000w" sizes="100vw" alt="Arushi smiling on a beach at dusk" fetchpriority="high" onerror="if(this.srcset){this.removeAttribute('srcset');this.src='main.jpg'}"></div>
+      <canvas id="gl" class="fog" aria-hidden="true"></canvas>
+      <h1 class="name" id="name" aria-label="Arushi Agarwal"><span class="first" aria-hidden="true">ARUSHI</span><span class="last" id="last" aria-hidden="true">AGARWAL</span></h1>
+      <p class="hint" id="hint">wipe the glass · or scroll</p>
+      <p class="hello serif" id="greet">hi, I’m Arushi.</p>
+      <div class="frame" id="frame" aria-hidden="true"><svg id="scal"></svg><img src="main.jpg" srcset="main-1200.webp 1200w, main.webp 2000w" sizes="(max-width: 820px) 90vw, 45vw" alt="" loading="lazy" onerror="if(this.srcset){this.removeAttribute('srcset');this.src='main.jpg'}"></div>
+      <div class="aboutme" id="aboutme">
+        <p class="ab-k serif">about me</p>
+        <!-- ABOUT ME: replace the paragraph below with your own 2–4 sentences -->
+        <p class="ab-t" data-words>Write two to four sentences about yourself here: what you love, what drives you, and what you’re up to right now.</p>
+      </div>
+      <span id="about" class="anchor" aria-hidden="true"></span>
+    </div>
+  </section>
+
+  <section class="work zone" id="work" data-tone="golden">
+    <div class="col">
+      <h2 data-split>Work</h2>
+      <div class="list">
+        <button type="button" class="item rise" data-pv="orion"><b>UW ARC Lab</b><em>2026 – now</em><span>Software lead, drone navigation research</span><i class="more" aria-hidden="true">+</i></button>
+        <button type="button" class="item rise" data-pv="kpmg"><b>KPMG × Break Through Tech</b><em>2026 – now</em><span>ML consultant</span><i class="more" aria-hidden="true">+</i></button>
+        <button type="button" class="item rise" data-pv="bio"><b>Biovision Research</b><em>2024 – 2025</em><span>Founder, health tech</span><i class="more" aria-hidden="true">+</i></button>
+      </div>
+      <p class="sub rise">Things I’ve built</p>
+      <div class="list">
+        <button type="button" class="item rise" data-pv="codesage"><b>CodeSage</b><em>Jul 2026</em><span>AI coding assistant</span><i class="more" aria-hidden="true">+</i></button>
+        <button type="button" class="item rise" data-pv="pulse"><b>Pulse</b><em>Jun 2026</em><span>Event pipeline on AWS</span><i class="more" aria-hidden="true">+</i></button>
+        <button type="button" class="item rise" data-pv="atlas"><b>Atlas Search</b><em>Mar 2026</em><span>Search engine in C++</span><i class="more" aria-hidden="true">+</i></button>
+      </div>
+      <p class="also rise">More on <a href="https://linkedin.com/in/arush1agarwal">LinkedIn</a>.</p>
+    </div>
+  </section>
+
+  <section class="prints zone" id="prints" data-tone="merlot">
+    <div class="pin">
+      <svg class="clock" id="clock" viewBox="0 0 400 400" aria-hidden="true"></svg>
+      <h2 data-split>off the clock</h2>
+      <div class="pile">
+      <figure class="print" data-r="-5"><div class="ph">photo</div><figcaption>on a trail</figcaption></figure>
+      <figure class="print" data-r="4"><div class="ph b">photo</div><figcaption>at the piano</figcaption></figure>
+      <figure class="print" data-r="-2"><div class="ph c">photo</div><figcaption>mid-debate</figcaption></figure>
+      <figure class="print" data-r="6"><div class="ph d">photo</div><figcaption>something I painted</figcaption></figure>
+      <figure class="print" data-r="-4"><div class="ph">photo</div><figcaption>game day</figcaption></figure>
+      <figure class="print" data-r="2"><div class="ph b">photo</div><figcaption>somewhere with a view</figcaption></figure>
+      </div>
+      <span class="count" id="count" aria-hidden="true">1 / 6</span>
+    </div>
+  </section>
+
+  <section class="bye zone" id="hello-sec" data-tone="night">
+    <div class="col" id="say-hi">
+      <h2 data-split>say <span class="serif">hi.</span></h2>
+      <div class="links2 rise">
+        <button type="button" class="copy" id="copy">arushi22@uw.edu <span id="copyT">· copy</span></button>
+        <a href="https://github.com/arushi-a1">GitHub</a>
+        <a href="https://linkedin.com/in/arush1agarwal">LinkedIn</a>
+      </div>
+      <footer>Seattle · © 2026 Arushi Agarwal</footer>
+    </div>
+  </section>
+</main>
+
+<section id="thoughts" aria-label="Thoughts">
+  <div class="col">
+    <h1>thoughts<span class="serif" style="color:var(--acc)">.</span></h1>
+    <p class="intro">Notes on things I keep turning over.</p>
+    <div id="posts"></div>
+  </div>
+</section>
+
+<script>
+{
+  // Add posts here: { title, date, blurb, href }
+  const POSTS = [];
+
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const narrow = matchMedia('(max-width: 820px)');
+  const body = document.body;
+  const $ = (s) => document.querySelector(s);
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  const ease = (t) => t * t * (3 - 2 * t);
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const prog = (el) => { const r = el.getBoundingClientRect(); const s = r.height - innerHeight; return s > 0 ? clamp(-r.top / s, 0, 1) : 0; };
+
+  // ================= fogged-window landing =================
+  let setFog = () => {}, fogOn = true;
+  {
+
+  const cv = document.getElementById('gl');
+  const pin = document.querySelector('#top .pin');
+  const nameEl = document.getElementById('name'), hint = document.getElementById('hint');
+  const first = nameEl.querySelector('.first'), last = document.getElementById('last');
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine = matchMedia('(hover: hover)').matches;
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const img = document.querySelector('#photo img');
+
+  const spaceName = () => {
+    last.style.letterSpacing = '0px'; last.style.marginRight = '0px';
+    const fw = first.getBoundingClientRect().width, lw = last.getBoundingClientRect().width;
+    const ls = Math.max(0, (fw * 0.8 - lw) / 6);
+    last.style.letterSpacing = ls + 'px'; last.style.marginRight = -ls + 'px';
+  };
+
+  // ---------- living letters ----------
+  const letters = [];
+  const split = (el, row) => {
+    const txt = el.textContent; el.textContent = '';
+    [...txt].forEach((c, i) => {
+      const sp = document.createElement('span'); sp.className = 'ch'; sp.textContent = c; el.appendChild(sp);
+      const big = row === 0;
+      letters.push({ el: sp, row, i, n: txt.length,
+        sx: rnd(-1, 1) * (big ? 46 : 30), sy: rnd(-1, 1) * (big ? 38 : 22) + (big ? 0 : 18), sr: rnd(-1, 1) * (big ? 70 : 30), ss: big ? rnd(.25, 1.9) : rnd(.6, 1.4),
+        delay: big ? 120 + i * 110 + rnd(0, 60) : 900 + i * 55,
+        fly: rnd(10, 26), fr: rnd(-1, 1) * 35, fx: rnd(-1, 1) * 6, ox: 0, oy: 0, rot: 0, cx: 0, cy: 0 });
+    });
+  };
+  split(first, 0); split(last, 1);
+  let T0 = Infinity;
+  let ptr = null, scrollE = 0;
+  addEventListener('pointermove', (e) => { ptr = [e.clientX, e.clientY]; }, { passive: true });
+  document.addEventListener('pointerleave', () => { ptr = null; });
+  const measure = () => { for (const L of letters) { const r = L.el.getBoundingClientRect(); L.cx = r.left + r.width / 2; L.cy = r.top + r.height / 2; } };
+  const liveLetters = (now) => {
+    if (!fogOn) { requestAnimationFrame(liveLetters); return; }
+    for (const L of letters) {
+      let k = reduce ? 1 : Math.min(1, Math.max(0, (now - T0 - L.delay) / (L.row ? 900 : 1300)));
+      k = 1 - Math.pow(1 - k, 4);
+      // assemble
+      const ax = L.sx * (1 - k), ay = L.sy * (1 - k), ar = L.sr * (1 - k), as = 1 + (L.ss - 1) * (1 - k);
+      // cursor: letters lean away from the pointer
+      let tx = 0, ty = 0, tr = 0;
+      if (ptr && k >= 1 && !reduce) {
+        const dx = L.cx - ptr[0], dy = L.cy - ptr[1], d = Math.hypot(dx, dy), R = 260;
+        if (d < R) { const f = Math.pow(1 - d / R, 2); tx = dx / (d || 1) * f * 26; ty = dy / (d || 1) * f * 20; tr = (dx / (d || 1)) * f * 9; }
+      }
+      L.ox += (tx - L.ox) * .12; L.oy += (ty - L.oy) * .12; L.rot += (tr - L.rot) * .12;
+      // scroll: letters drift off the glass, each its own way
+      const order = L.row ? .25 + L.i / L.n * .3 : L.i / L.n * .35;
+      const sp = Math.min(1, Math.max(0, (scrollE - order * .5) / .55));
+      const se = sp * sp;
+      const fx = L.fx * se, fy = -L.fly * se, fr = L.fr * se;
+      const op = Math.min(1, k * 1.4) * (1 - Math.min(1, sp * 1.25));
+      const blur = (1 - k) * 10 + sp * 6;
+      L.el.style.transform = `translate(${(ax + fx).toFixed(2)}vw, ${(ay + fy).toFixed(2)}vh) translate(${L.ox.toFixed(1)}px, ${L.oy.toFixed(1)}px) rotate(${(ar + fr + L.rot).toFixed(1)}deg) scale(${(as * (1 - sp * .25)).toFixed(3)})`;
+      L.el.style.opacity = op.toFixed(3);
+      L.el.style.filter = blur > .2 ? `blur(${blur.toFixed(1)}px)` : 'none';
+    }
+    requestAnimationFrame(liveLetters);
+  };
+  // hold the opening until the photo and fonts are ready, so nothing flashes half-drawn
+  {
+    const ph = document.querySelector('#photo img');
+    const imgReady = new Promise((res) => { if (ph.complete && ph.naturalWidth) res(); else { ph.addEventListener('load', res, { once: true }); ph.addEventListener('error', res, { once: true }); } });
+    const fontReady = document.fonts ? document.fonts.ready : Promise.resolve();
+    let opened = false;
+    const open = () => { if (opened) return; opened = true; document.body.classList.remove('loading'); T0 = performance.now() + 250; };
+    Promise.all([imgReady, fontReady]).then(() => requestAnimationFrame(open));
+    setTimeout(open, 3000);
+  }
+  // measure resting positions after layout and fonts settle
+  const settle = () => { const saved = letters.map((L) => L.el.style.transform); letters.forEach((L) => { L.el.style.transform = 'none'; }); measure(); letters.forEach((L, i) => { L.el.style.transform = saved[i]; }); };
+  addEventListener('resize', () => setTimeout(settle, 50));
+  setTimeout(settle, 2600);
+  requestAnimationFrame(liveLetters);
+
+  const gl = cv.getContext('webgl', { premultipliedAlpha: false, antialias: false });
+  if (!gl) { document.body.classList.add('nogl'); spaceName(); setFog = (v) => { scrollE = v; }; }
+  else {
+    // ---------- shaders ----------
+    const VS = 'attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}';
+    const FS = `
+precision mediump float;
+uniform sampler2D uBg, uFog, uWater, uClear;
+uniform vec2 uRes; uniform vec4 uImg; uniform float uScroll, uTime, uDpr;
+vec2 toImg(vec2 px){ return (px - uImg.xy) / uImg.zw; }
+float hash(vec2 p){ return fract(sin(dot(p, vec2(127.1, 311.7))) * 43758.5453); }
+float noise(vec2 p){ vec2 i=floor(p), f=fract(p); f=f*f*(3.-2.*f);
+  return mix(mix(hash(i),hash(i+vec2(1,0)),f.x), mix(hash(i+vec2(0,1)),hash(i+vec2(1,1)),f.x), f.y); }
+float fbm(vec2 p){ float v=0., a=.5; for(int i=0;i<5;i++){ v+=a*noise(p); p*=2.03; a*=.5; } return v; }
+void main(){
+  vec2 px = vec2(gl_FragCoord.x / uDpr, uRes.y - gl_FragCoord.y / uDpr);
+  vec2 uv = px / uRes;
+  vec3 sharp = texture2D(uBg, toImg(px)).rgb;
+  vec3 fog = texture2D(uFog, uv).rgb;
+
+  // fog clearing: wipes and trails, plus patchy edge-first evaporation on scroll
+  float wiped = texture2D(uClear, uv).a;
+  float edge = min(min(uv.x, 1. - uv.x), min(uv.y, 1. - uv.y)) * 2.;
+  float e = fbm(uv * vec2(3.2, 2.4) + 4.1) * .62 + edge * .5;
+  float evap = smoothstep(e - .07, e + .07, uScroll * 1.25);
+  float clear = clamp(max(wiped, evap), 0., 1.);
+  // a faint damp sheen stays where the fog has just gone
+  vec3 glass = mix(fog, sharp * .97 + vec3(.012, .008, .004), clear);
+
+  // drops: refract the sharp scene, flipped and minified, with dark rims and a glint
+  vec4 w = texture2D(uWater, uv);
+  float a = smoothstep(.36, .5, w.a);
+  if (a > 0.) {
+    vec2 n = (w.rg - .5) * 2.;
+    float th = w.b;
+    vec2 off = n * (22. + 30. * th);
+    vec3 refrFog = texture2D(uFog, (px - off * 1.6) / uRes).rgb;
+    vec3 refrSharp = texture2D(uBg, toImg(px - off)).rgb;
+    vec3 refr = mix(refrFog, refrSharp * 1.04, .6 + .4 * clear);
+    float rim = smoothstep(.02, .6, th);
+    vec3 drop = refr * mix(.42, 1.06, rim);
+    drop *= 1. - .35 * smoothstep(.12, .0, th);
+    vec3 N = normalize(vec3(n.x, -n.y, .35 + th));
+    float spec = pow(max(dot(N, normalize(vec3(-.45, .55, .7))), 0.), 70.);
+    float back = pow(max(dot(N, normalize(vec3(.25, -.75, .45))), 0.), 14.);
+    drop += vec3(1.) * spec * .85 + vec3(1., .96, .88) * back * .18;
+    glass = mix(glass, drop, a);
+  }
+  gl_FragColor = vec4(glass, 1.);
+}`;
+    const sh = (type, src) => { const s = gl.createShader(type); gl.shaderSource(s, src); gl.compileShader(s); if (!gl.getShaderParameter(s, gl.COMPILE_STATUS)) console.error(gl.getShaderInfoLog(s)); return s; };
+    const prog = gl.createProgram();
+    gl.attachShader(prog, sh(gl.VERTEX_SHADER, VS)); gl.attachShader(prog, sh(gl.FRAGMENT_SHADER, FS)); gl.linkProgram(prog);
+    if (!gl.getProgramParameter(prog, gl.LINK_STATUS)) console.error(gl.getProgramInfoLog(prog));
+    gl.useProgram(prog);
+    const buf = gl.createBuffer(); gl.bindBuffer(gl.ARRAY_BUFFER, buf);
+    gl.bufferData(gl.ARRAY_BUFFER, new Float32Array([-1, -1, 1, -1, -1, 1, -1, 1, 1, -1, 1, 1]), gl.STATIC_DRAW);
+    const loc = gl.getAttribLocation(prog, 'p'); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
+    const U = (n) => gl.getUniformLocation(prog, n);
+    const uRes = U('uRes'), uImg = U('uImg'), uScroll = U('uScroll'), uTime = U('uTime'), uDpr = U('uDpr');
+    const tex = (unit, name) => {
+      const t = gl.createTexture(); gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, t);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_S, gl.CLAMP_TO_EDGE); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_WRAP_T, gl.CLAMP_TO_EDGE);
+      gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MIN_FILTER, gl.LINEAR); gl.texParameteri(gl.TEXTURE_2D, gl.TEXTURE_MAG_FILTER, gl.LINEAR);
+      gl.uniform1i(U(name), unit); return t;
+    };
+    const tBg = tex(0, 'uBg'), tFog = tex(1, 'uFog'), tWater = tex(2, 'uWater'), tClear = tex(3, 'uClear');
+    const upload = (unit, t, src) => { gl.activeTexture(gl.TEXTURE0 + unit); gl.bindTexture(gl.TEXTURE_2D, t); gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, src); };
+
+    // ---------- drop sprite: normal in RG, thickness in B, soft coverage in A ----------
+    const SP = 96, sprite = document.createElement('canvas'); sprite.width = sprite.height = SP;
+    { const c = sprite.getContext('2d'), d = c.createImageData(SP, SP);
+      for (let j = 0; j < SP; j++) for (let i = 0; i < SP; i++) {
+        const x = (i + .5) / (SP / 2) - 1, y = (j + .5) / (SP / 2) - 1, r = Math.hypot(x, y), k = (j * SP + i) * 4;
+        if (r >= 1) { d.data[k + 3] = 0; continue; }
+        const z = Math.sqrt(1 - r * r);
+        d.data[k] = (x * .5 + .5) * 255; d.data[k + 1] = (y * .5 + .5) * 255; d.data[k + 2] = z * 255;
+        d.data[k + 3] = Math.pow(1 - r * r, .7) * 255;
+      }
+      c.putImageData(d, 0, 0); }
+    const SPR = 1 / 0.74; // coverage threshold sits at ~74% of the sprite radius
+
+    // ---------- 2D layers ----------
+    const fogC = document.createElement('canvas'), fctx = fogC.getContext('2d');
+    const small = document.createElement('canvas'), sctx = small.getContext('2d');
+    const grain = document.createElement('canvas'), gctx = grain.getContext('2d');
+    const water = document.createElement('canvas'), wctx = water.getContext('2d');
+    const clearC = document.createElement('canvas'), cctx = clearC.getContext('2d');
+    let W = 0, H = 0, FS_ = 0.5, lights = [], beads = [], runners = [], t = 0, scroll = 0;
+
+    const size = () => {
+      const r = pin.getBoundingClientRect(); if (r.width < 2 || r.height < 2) return; W = r.width; H = r.height;
+      const dpr = Math.min(1.5, devicePixelRatio || 1);
+      cv.width = Math.round(W * dpr); cv.height = Math.round(H * dpr); gl.viewport(0, 0, cv.width, cv.height);
+      gl.uniform1f(uDpr, cv.height / H);
+      fogC.width = Math.round(W * FS_); fogC.height = Math.round(H * FS_);
+      clearC.width = fogC.width; clearC.height = fogC.height;
+      water.width = Math.round(W); water.height = Math.round(H);
+      const sc = Math.max(W / img.naturalWidth, H / img.naturalHeight), dw = img.naturalWidth * sc, dh = img.naturalHeight * sc;
+      const ox = (W - dw) * 0.47, oy = (H - dh) * 0.34;
+      gl.uniform2f(uRes, W, H); gl.uniform4f(uImg, ox, oy, dw, dh);
+      // blurred base for the fog (draw tiny, scale up = soft blur everywhere)
+      small.width = Math.max(24, Math.round(W / 24)); small.height = Math.max(16, Math.round(H / 24));
+      sctx.imageSmoothingQuality = 'high';
+      sctx.drawImage(img, ox / W * small.width, oy / H * small.height, dw / W * small.width, dh / H * small.height);
+      // fine condensation grain
+      grain.width = fogC.width; grain.height = fogC.height;
+      const gd = gctx.createImageData(grain.width, grain.height);
+      for (let i = 0; i < gd.data.length; i += 4) { const v = Math.random(); gd.data[i] = gd.data[i + 1] = gd.data[i + 2] = 255; gd.data[i + 3] = v > .94 ? 26 : v > .7 ? 9 : 0; }
+      gctx.putImageData(gd, 0, 0);
+      lights = Array.from({ length: Math.round(12 + W / 100) }, () => ({ x: rnd(0, W), y: rnd(0, H * .75), r: rnd(22, 90), h: rnd(22, 40), a: rnd(.22, .55), p: rnd(0, 6.28), s: rnd(.3, 1), vx: rnd(-.08, .08) }));
+      beads = []; runners = [];
+      for (let i = 0, n = target(); i < n; i++) beads.push(newBead(rnd(0, W), beadY()));
+      cctx.clearRect(0, 0, clearC.width, clearC.height);
+      upload(0, tBg, img);
+      spaceName();
+    };
+    // condensation collects lower on the glass
+    const beadY = () => H * (1 - Math.pow(Math.random(), 1.8) * .92);
+    const newBead = (x, y, grow) => { const k = Math.random(); const r = k < .12 ? rnd(8, 14) : k < .45 ? rnd(4, 8) : rnd(2, 4); return { x, y, r: grow ? 0 : r, target: r }; };
+    const target = () => Math.round(W * H / 16000);
+
+    const drawFog = () => {
+      const fw = fogC.width, fh = fogC.height;
+      fctx.globalCompositeOperation = 'source-over'; fctx.imageSmoothingQuality = 'high';
+      fctx.drawImage(small, 0, 0, fw, fh);
+      const hz = fctx.createLinearGradient(0, 0, 0, fh);
+      hz.addColorStop(0, 'rgba(238,243,240,.58)'); hz.addColorStop(.5, 'rgba(224,236,232,.46)'); hz.addColorStop(1, 'rgba(242,236,224,.55)');
+      fctx.fillStyle = hz; fctx.fillRect(0, 0, fw, fh);
+      const sun = fctx.createRadialGradient(fw * .82, fh * .12, 0, fw * .82, fh * .12, fw * .55);
+      sun.addColorStop(0, 'rgba(255,250,236,.38)'); sun.addColorStop(1, 'rgba(255,250,236,0)');
+      fctx.fillStyle = sun; fctx.fillRect(0, 0, fw, fh);
+    };
+
+    const clearAt = (x, y, r, a = 1) => {
+      const X = x * FS_, Y = y * FS_, R = r * FS_;
+      const g = cctx.createRadialGradient(X, Y, 0, X, Y, R);
+      g.addColorStop(0, `rgba(0,0,0,${a})`); g.addColorStop(.65, `rgba(0,0,0,${a * .85})`); g.addColorStop(1, 'rgba(0,0,0,0)');
+      cctx.fillStyle = g; cctx.beginPath(); cctx.arc(X, Y, R, 0, 6.283); cctx.fill();
+    };
+
+    const step = () => {
+      if (!fogOn) { if (!reduce) requestAnimationFrame(step); return; }
+      t++;
+      // fog creeps back
+      cctx.globalCompositeOperation = 'destination-out'; cctx.fillStyle = 'rgba(0,0,0,.005)'; cctx.fillRect(0, 0, clearC.width, clearC.height);
+      cctx.globalCompositeOperation = 'source-over';
+      const shrink = 1 - Math.min(1, scroll * 1.3);
+      if (!reduce) {
+        // beads condense slowly
+        for (const b of beads) if (b.r < b.target) b.r = Math.min(b.target, b.r + .02);
+        if (t % 90 === 0 && beads.length < target()) beads.push(newBead(rnd(0, W), beadY(), true));
+        // heavy drops let go (more often while the glass is clearing)
+        const rate = .0035 + scroll * .03;
+        const heavy = beads.filter((b) => b.r > 8 && b.r >= b.target && b.y < H * .8);
+        if (runners.length < 2 + Math.round(scroll * 4) && heavy.length && Math.random() < rate) {
+          const b = heavy[Math.floor(Math.random() * heavy.length)];
+          beads.splice(beads.indexOf(b) >>> 0, beads.includes(b) ? 1 : 0);
+          runners.push({ x: b.x, y: b.y, r: Math.max(7, b.r), v: 0, pause: 0, wob: rnd(0, 6.28), dist: 0 });
+        }
+        runners = runners.filter((d) => {
+          if (d.pause > 0) { d.pause--; return true; }
+          if (Math.random() < .01) { d.pause = Math.round(rnd(8, 50)); d.v *= .15; return true; }
+          d.v = Math.min(.6 + d.r * .2, d.v + .02 + d.r * .004);
+          d.wob += .05;
+          const nx = d.x + Math.sin(d.wob) * .4 + rnd(-.3, .3), ny = d.y + d.v;
+          const n = Math.max(1, Math.ceil(d.v / 2));
+          for (let i = 1; i <= n; i++) clearAt(d.x + (nx - d.x) * i / n, d.y + (ny - d.y) * i / n, d.r * 1.05, .95);
+          d.dist += ny - d.y; d.x = nx; d.y = ny;
+          // leave small beads behind in the trail
+          if (d.dist > 22) { d.dist = 0; if (Math.random() < .45) { const r = rnd(1.2, 2.6); beads.push({ x: d.x + rnd(-d.r * .3, d.r * .3), y: d.y - d.r * rnd(2.4, 3.6), r, target: r }); d.r = Math.max(6, d.r - .1); } }
+          // swallow beads it touches
+          for (let i = beads.length - 1; i >= 0; i--) { const b = beads[i]; if (Math.hypot(b.x - d.x, b.y - d.y) < d.r * .9 + b.r) { d.r = Math.min(16, Math.sqrt(d.r * d.r + b.r * b.r * .8)); beads.splice(i, 1); } }
+          return d.y < H + 30;
+        });
+      }
+      // render the water map
+      wctx.clearRect(0, 0, W, H);
+      for (const b of beads) { const r = b.r * SPR * shrink; if (r > .5) wctx.drawImage(sprite, b.x - r, b.y - r, r * 2, r * 2); }
+      for (const d of runners) { const rx = d.r * SPR * .95, ry = d.r * SPR * 1.22; wctx.drawImage(sprite, d.x - rx, d.y - ry * .85, rx * 2, ry * 2); }
+      drawFog();
+      upload(1, tFog, fogC); upload(2, tWater, water); upload(3, tClear, clearC);
+      gl.uniform1f(uScroll, scroll); gl.uniform1f(uTime, t / 60);
+      gl.drawArrays(gl.TRIANGLES, 0, 6);
+      if (!reduce) requestAnimationFrame(step);
+    };
+
+    // wiping
+    let down = false, lastP = null;
+    const pos = (e) => { const r = cv.getBoundingClientRect(); return [e.clientX - r.left, e.clientY - r.top]; };
+    const wipeTo = (p) => {
+      const from = lastP || p, n = Math.max(1, Math.ceil(Math.hypot(p[0] - from[0], p[1] - from[1]) / 10));
+      for (let i = 1; i <= n; i++) {
+        const x = from[0] + (p[0] - from[0]) * i / n, y = from[1] + (p[1] - from[1]) * i / n;
+        clearAt(x, y, 48);
+        for (let k = beads.length - 1; k >= 0; k--) if (Math.hypot(beads[k].x - x, beads[k].y - y) < 40) beads.splice(k, 1);
+      }
+      lastP = p; hint.style.opacity = 0;
+      if (reduce) step();
+    };
+    cv.addEventListener('pointerdown', (e) => { down = true; lastP = null; wipeTo(pos(e)); });
+    cv.addEventListener('pointermove', (e) => { if (e.pointerType === 'mouse' || down) wipeTo(pos(e)); });
+    cv.addEventListener('pointerleave', () => { lastP = null; });
+    addEventListener('pointerup', () => { down = false; lastP = null; });
+
+    setFog = (v, show) => {
+      scroll = v; scrollE = v; fogOn = show;
+      if (v > .02) hint.style.opacity = 0;
+      if (reduce && show) step();
+    };
+
+    let started = false;
+    const start = () => { size(); if (!started) { started = true; step(); } };
+    const ro = new ResizeObserver(() => { if (img.naturalWidth) { size(); if (reduce) step(); } }); ro.observe(pin);
+    if (document.fonts) document.fonts.ready.then(() => { spaceName(); setTimeout(settle, 1800); });
+    if (img.complete && img.naturalWidth) start(); else img.addEventListener('load', start);
+  }
+
+  }
+  // thoughts view
+  $('#posts').innerHTML = POSTS.length
+    ? POSTS.map((p) => `<a class="post" href="${esc(p.href || '#thoughts')}"><b>${esc(p.title)}</b><em>${esc(p.date || '')}</em><span>${esc(p.blurb || '')}</span></a>`).join('')
+    : '<div class="empty"><span class="serif">First one’s brewing.</span>Check back soon.</div>';
+
+  const route = () => {
+    const h = location.hash.slice(1);
+    const t = h === 'thoughts';
+    body.classList.toggle('t', t);
+    $('#nThoughts').classList.toggle('on', t);
+    if (t) { body.dataset.tone = 'espresso'; body.classList.remove('bright'); scrollTo(0, 0); return; }
+    if (h && document.getElementById(h)) { document.getElementById(h).scrollIntoView(); }
+    onScroll();
+  };
+  addEventListener('hashchange', route);
+
+  const io = new IntersectionObserver((es) => es.forEach((e) => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: 0.2 });
+  document.querySelectorAll('.rise').forEach((el) => io.observe(el));
+
+  const zones = [...document.querySelectorAll('.zone')];
+  const land = $('#top'), photo = $('#photo'), hello = $('#greet'), fogCv = $('#gl'), nameH = $('#name'), hintP = $('#hint'), aboutme = $('#aboutme'), frameEl = $('#frame'), pimg = $('#photo img');
+  const clock = $('#clock');
+  {
+    let t = '<circle cx="200" cy="200" r="196" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="200" cy="200" r="182" fill="none" stroke="currentColor" stroke-width="1"/>';
+    for (let i = 0; i < 60; i++) {
+      const a = i * 6 * Math.PI / 180, big = i % 5 === 0, r1 = big ? 160 : 170, r2 = 178;
+      t += `<line x1="${200 + r1 * Math.sin(a)}" y1="${200 - r1 * Math.cos(a)}" x2="${200 + r2 * Math.sin(a)}" y2="${200 - r2 * Math.cos(a)}" stroke="currentColor" stroke-width="${big ? 4 : 1.5}" stroke-linecap="round"/>`;
+    }
+    ['XII','III','VI','IX'].forEach((n, i) => { const a = i * 90 * Math.PI / 180; t += `<text x="${200 + 132 * Math.sin(a)}" y="${200 - 132 * Math.cos(a)}" text-anchor="middle" dominant-baseline="central" font-family="Instrument Serif, serif" font-size="30" fill="currentColor">${n}</text>`; });
+    t += '<line class="hand" id="hh" x1="200" y1="214" x2="200" y2="110" stroke="currentColor" stroke-width="7" stroke-linecap="round"/><line class="hand" id="mh" x1="200" y1="222" x2="200" y2="58" stroke="currentColor" stroke-width="4" stroke-linecap="round"/><circle cx="200" cy="200" r="7" fill="currentColor"/>';
+    clock.innerHTML = t;
+  }
+  const hh = $('#hh'), mh = $('#mh');
+  const scal = $('#scal');
+  const scallops = (w, h) => {
+    const r0 = 11, e = r0;
+    const edge = (len) => { const n = Math.max(3, Math.round(len / (r0 * 2))); return [n, len / (n * 2)]; };
+    const [nx, rx] = edge(w - e * 2), [ny, ry] = edge(h - e * 2);
+    let d = `M${e} ${e}`;
+    for (let i = 0; i < nx; i++) d += ` a${rx} ${rx} 0 0 1 ${rx * 2} 0`;
+    for (let i = 0; i < ny; i++) d += ` a${ry} ${ry} 0 0 1 0 ${ry * 2}`;
+    for (let i = 0; i < nx; i++) d += ` a${rx} ${rx} 0 0 1 ${-rx * 2} 0`;
+    for (let i = 0; i < ny; i++) d += ` a${ry} ${ry} 0 0 1 0 ${-ry * 2}`;
+    d += 'Z';
+    const i2 = 17;
+    return `<path d="${d}" fill="#F3E4CC"/><rect x="${i2}" y="${i2}" width="${w - i2 * 2}" height="${h - i2 * 2}" rx="12" fill="none" stroke="#C9A77F" stroke-width="1.5" stroke-dasharray="2 5" stroke-linecap="round"/>`;
+  };
+  const prints = $('#prints'), cards = [...prints.querySelectorAll('.print')], count = $('#count');
+  prints.style.setProperty('--n', cards.length);
+
+  let ticking = false;
+  const frame = () => {
+    ticking = false;
+    if (body.classList.contains('t')) return;
+    const mid = innerHeight * 0.55;
+    for (const z of zones) { const r = z.getBoundingClientRect(); if (r.top <= mid && r.bottom >= mid) { if (body.dataset.tone !== z.dataset.tone) body.dataset.tone = z.dataset.tone; break; } }
+
+    const lp = prog(land);
+    const W = innerWidth, H = innerHeight;
+    const fogS = clamp(lp / 0.36, 0, 1);
+    let q = ease(clamp((lp - 0.58) / 0.28, 0, 1));
+    if (reduce) q = lp > 0.5 ? 1 : 0;
+    const fogFade = clamp((lp - 0.36) / 0.05, 0, 1);
+    setFog(reduce ? (lp > 0.15 ? 1 : 0) : fogS, fogFade < 1);
+    fogCv.style.opacity = (1 - fogFade).toFixed(3);
+    fogCv.style.visibility = fogFade >= 1 ? 'hidden' : 'visible';
+    nameH.style.visibility = fogFade >= 1 ? 'hidden' : 'visible';
+    hintP.style.visibility = fogFade >= 1 ? 'hidden' : 'visible';
+    body.classList.toggle('bright', lp < 0.57);
+    hello.classList.toggle('on', lp > 0.42 && q < 0.04);
+
+    // photo shrinks into a landscape frame on the left; the about text arrives beside it
+    const n = narrow.matches, R = 1.54, pad = 26;
+    const fw = n ? W * 0.84 : Math.min(W * 0.44, H * 0.62 * R);
+    const fh = fw / R;
+    const fx = n ? (W - fw) / 2 : W * 0.07;
+    const fy = n ? Math.max(76, H * 0.12) : (H - fh) / 2;
+    const k = fw / W, m = ease(clamp(q / 0.7, 0, 1));
+    const sc = 1 + (k - 1) * m;
+    const tx = fx * m, ty = (fy - (H * k - fh) / 2) * m;
+    photo.style.transform = `translate(${tx.toFixed(1)}px, ${ty.toFixed(1)}px) scale(${sc.toFixed(4)})`;
+    const cy = Math.max(0, (H - fh / k) / 2 * m).toFixed(1);
+    photo.style.clipPath = m > 0 ? `inset(${cy}px 0 ${cy}px 0 round ${(12 / sc).toFixed(1)}px)` : 'none';
+    // the photo sits exactly where the fog shader draws it
+    const iw = pimg.naturalWidth || 2000, ih = pimg.naturalHeight || 1299;
+    const cv = Math.max(W / iw, H / ih), dw = iw * cv, dh = ih * cv;
+    pimg.style.width = dw.toFixed(1) + 'px'; pimg.style.height = dh.toFixed(1) + 'px';
+    pimg.style.transform = `translate(${((W - dw) * 0.47).toFixed(1)}px, ${((H - dh) * 0.34).toFixed(1)}px)`;
+    photo.classList.toggle('framed', q > 0.02);
+    const fo = clamp((q - 0.55) / 0.3, 0, 1);
+    const key = `${Math.round(fw)}x${Math.round(fh)}`;
+    if (frameEl.dataset.k !== key) { frameEl.dataset.k = key; scal.innerHTML = scallops(fw + pad * 2, fh + pad * 2); }
+    Object.assign(frameEl.style, { left: `${fx - pad}px`, top: `${fy - pad}px`, width: `${fw + pad * 2}px`, height: `${fh + pad * 2}px`, opacity: fo.toFixed(3), visibility: fo > 0 ? 'visible' : 'hidden', transform: `scale(${(0.97 + 0.03 * fo).toFixed(4)})` });
+    photo.style.opacity = fo >= 1 ? '0' : '1';
+    if (n) aboutme.style.top = `${fy + fh + pad + 36}px`;
+    else aboutme.style.top = '';
+    const a = clamp((q - 0.5) / 0.5, 0, 1);
+    aboutme.style.opacity = a.toFixed(3);
+    aboutme.style.marginTop = `${((1 - a) * 30).toFixed(1)}px`;
+    aboutme.style.visibility = a > 0 ? 'visible' : 'hidden';
+    if (reduce) return;
+
+    // prints drop onto the pile
+    const pp = prog(prints) * (cards.length + 0.8);
+    cards.forEach((c, i) => {
+      const t = ease(clamp(pp - i + (i === 0 ? 1 : 0), 0, 1));
+      const r = +c.dataset.r;
+      c._t = t;
+      c.style.transform = `translateY(${(1 - t) * 110}vh) rotate(${r + (1 - t) * r * 3}deg) ${c._x || ''}`;
+    });
+    const tp = prog(prints);
+    mh.style.transform = `rotate(${tp * 720}deg)`;
+    hh.style.transform = `rotate(${150 + tp * 60}deg)`;
+    count.textContent = `${clamp(Math.ceil(pp) || 1, 1, cards.length)} / ${cards.length}`;
+  };
+  function onScroll() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', onScroll);
+  pimg.addEventListener('load', onScroll);
+  route();
+}
+</script>
+<script>
+{
+  // ================= experience layer =================
+  const body = document.body;
+  const $ = (id) => document.getElementById(id);
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fineP = matchMedia('(hover: hover) and (pointer: fine)').matches;
+  const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+  const rnd = (a, b) => a + Math.random() * (b - a);
+  const rerender = () => dispatchEvent(new Event('scroll'));
+  const toastEl = $('toast');
+  let toastT = 0;
+  const toast = (msg) => { toastEl.textContent = msg; toastEl.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => toastEl.classList.remove('on'), 1800); };
+
+  // ---------- smooth scrolling ----------
+  let lenis = null;
+  if (!reduce && window.Lenis) {
+    try {
+      lenis = new window.Lenis({ lerp: 0.09, smoothWheel: true });
+      const raf = (t) => { lenis.raf(t); requestAnimationFrame(raf); };
+      requestAnimationFrame(raf);
+    } catch (e) { lenis = null; }
+  }
+
+  // ---------- page veil (fog over, fog clears) and anchor links ----------
+  const veil = $('veil');
+  const veilTo = (id) => {
+    veil.classList.add('on');
+    setTimeout(() => {
+      if (location.hash.slice(1) === id) dispatchEvent(new HashChangeEvent('hashchange'));
+      else location.hash = id;
+      setTimeout(() => veil.classList.remove('on'), 120);
+    }, 460);
+  };
+  document.addEventListener('click', (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    const id = a.getAttribute('href').slice(1);
+    if (id === 'thoughts' || body.classList.contains('t')) { e.preventDefault(); veilTo(id); return; }
+    const el = document.getElementById(id);
+    if (el && lenis) { e.preventDefault(); lenis.scrollTo(el, { duration: 1.6 }); }
+  });
+
+  let tx = -100, ty = -100, ptr = null;
+  if (fineP && !reduce) {
+    addEventListener('pointermove', (e) => { tx = e.clientX; ty = e.clientY; ptr = [tx, ty]; }, { passive: true });
+    document.addEventListener('pointerleave', () => { ptr = null; });
+  }
+
+  // ---------- headings assemble letter by letter, then lean from the cursor ----------
+  const splitHeads = [...document.querySelectorAll('[data-split]')];
+  const leanChars = [];
+  splitHeads.forEach((h) => {
+    let i = 0;
+    const walk = (node) => {
+      [...node.childNodes].forEach((n) => {
+        if (n.nodeType === 3) {
+          const f = document.createDocumentFragment();
+          [...n.textContent].forEach((c) => {
+            if (c === ' ') { f.append(' '); return; }
+            const sp = document.createElement('span'); sp.className = 'ch'; sp.textContent = c;
+            sp.style.setProperty('--dx', `${rnd(-60, 60).toFixed(0)}px`); sp.style.setProperty('--dy', `${rnd(-50, 40).toFixed(0)}px`);
+            sp.style.setProperty('--dr', `${rnd(-50, 50).toFixed(0)}deg`); sp.style.setProperty('--d', `${i * 45}ms`);
+            i++; f.append(sp); leanChars.push({ el: sp, h, x: 0, y: 0, r: 0 });
+          });
+          n.replaceWith(f);
+        } else if (n.nodeType === 1) walk(n);
+      });
+    };
+    walk(h);
+    h.setAttribute('aria-label', h.textContent);
+  });
+  const headIO = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in'); headIO.unobserve(e.target);
+    setTimeout(() => e.target.classList.add('settled'), 1700 + e.target.querySelectorAll('.ch').length * 45);
+  }), { threshold: 0.4 });
+  splitHeads.forEach((h) => headIO.observe(h));
+  const leanTick = () => {
+    for (const L of leanChars) {
+      let gx = 0, gy = 0, gr = 0;
+      if (ptr && L.h.classList.contains('settled')) {
+        const r = L.el.getBoundingClientRect();
+        if (r.bottom > -50 && r.top < innerHeight + 50) {
+          const dx = r.left + r.width / 2 - L.x - ptr[0], dy = r.top + r.height / 2 - L.y - ptr[1], d = Math.hypot(dx, dy), R = 200;
+          if (d < R) { const f = (1 - d / R) ** 2; gx = dx / (d || 1) * f * 16; gy = dy / (d || 1) * f * 12; gr = dx / (d || 1) * f * 8; }
+        }
+      }
+      L.x += (gx - L.x) * 0.15; L.y += (gy - L.y) * 0.15; L.r += (gr - L.r) * 0.15;
+      if (Math.abs(L.x) + Math.abs(L.y) > 0.05 || gx) { L.el.style.setProperty('--lx', `${L.x.toFixed(1)}px`); L.el.style.setProperty('--ly', `${L.y.toFixed(1)}px`); L.el.style.setProperty('--lr', `${L.r.toFixed(1)}deg`); }
+    }
+  };
+
+  // ---------- about text rises word by word ----------
+  const words = document.querySelector('[data-words]');
+  const aboutBox = $('aboutme');
+  if (words) {
+    const parts = words.textContent.trim().split(/\s+/);
+    words.textContent = '';
+    parts.forEach((w, i) => { const s = document.createElement('span'); s.className = 'wd'; s.textContent = w; s.style.setProperty('--d', `${i * 40}ms`); words.append(s, ' '); });
+  }
+  const wordsTick = () => { if (words && !words.classList.contains('in') && aboutBox.style.visibility === 'visible' && +aboutBox.style.opacity > 0.4) words.classList.add('in'); };
+
+  // ---------- work previews ----------
+  const ART = {
+    orion: '<svg viewBox="0 0 120 96"><path class="dash" d="M10 86 C30 60 50 80 64 52 S96 30 110 12"/><rect x="48" y="36" width="24" height="12" rx="4"/><circle cx="40" cy="30" r="8"/><circle cx="80" cy="30" r="8"/><path d="M48 36 L42 32 M72 36 L78 32"/></svg>',
+    kpmg: '<svg viewBox="0 0 120 96"><rect x="22" y="14" width="46" height="60" rx="4"/><rect x="32" y="22" width="46" height="60" rx="4"/><path d="M40 36h30M40 46h30M40 56h20"/><circle cx="86" cy="62" r="12"/><path d="M95 71l12 12"/></svg>',
+    bio: '<svg viewBox="0 0 120 96"><path d="M20 16h80v64H20z" class="dash"/><circle cx="60" cy="48" r="18"/><path d="M50 44c4-8 16-8 20 0M48 54c6 6 18 6 24 0"/><path d="M60 8v10M60 78v10M8 48h10M102 48h10"/></svg>',
+    codesage: '<svg viewBox="0 0 120 96"><path d="M38 28 L18 48 L38 68 M82 28 L102 48 L82 68 M68 20 L52 76"/></svg>',
+    pulse: '<svg viewBox="0 0 120 96"><path d="M6 52h22l8-22 12 44 10-30 6 8h50"/><rect x="18" y="74" width="14" height="10" rx="2" class="dash"/><rect x="40" y="74" width="14" height="10" rx="2" class="dash"/><rect x="62" y="74" width="14" height="10" rx="2" class="dash"/></svg>',
+    atlas: '<svg viewBox="0 0 120 96"><circle cx="50" cy="42" r="22"/><path d="M66 58l22 22"/><path d="M40 36h20M40 46h14" class="dash"/></svg>'
+  };
+  const LABEL = { orion: 'Project Orion · drone navigation without GPS', kpmg: 'RAG pipeline · cited research summaries', bio: 'DermaVision · 93% accuracy on 10k images', codesage: 'Repo-aware AI coding assistant', pulse: 'Async event pipeline on AWS', atlas: 'Crawler, index and BM25 ranking in C++' };
+  const pv = $('pv'), pvA = $('pvA'), pvT = $('pvT');
+  let pvOn = false;
+  const GL = 'abcdefghijklmnopqrstuvwxyz<>/{}=+*#';
+  const scramble = (el) => {
+    if (reduce || el._busy) return;
+    const fin = el.dataset.t || (el.dataset.t = el.textContent);
+    let f = 0; el._busy = true;
+    const go = () => {
+      f++;
+      el.textContent = [...fin].map((c, i) => (c === ' ' || i < f * 0.7) ? c : GL[Math.floor(Math.random() * GL.length)]).join('');
+      if (f * 0.7 < fin.length) requestAnimationFrame(go); else { el.textContent = fin; el._busy = false; }
+    };
+    go();
+  };
+  if (fineP) document.querySelectorAll('[data-pv]').forEach((it) => {
+    it.addEventListener('pointerenter', () => {
+      const k = it.dataset.pv; pvA.innerHTML = ART[k] || ''; pvT.textContent = LABEL[k] || '';
+      pv.classList.add('on'); pvOn = true; scramble(it.querySelector('b'));
+    });
+    it.addEventListener('pointerleave', () => { pv.classList.remove('on'); pvOn = false; });
+  });
+
+  // ---------- copy email ----------
+  $('copy').addEventListener('click', () => {
+    const done = () => { $('copyT').textContent = '· copied'; toast('email copied'); setTimeout(() => { $('copyT').textContent = '· copy'; }, 2200); };
+    try { navigator.clipboard.writeText('arushi22@uw.edu').then(done, () => toast('arushi22@uw.edu')); } catch (e) { toast('arushi22@uw.edu'); }
+  });
+
+  // ---------- ambient sound: waves, made in the browser ----------
+  const snd = $('snd');
+  let ac = null, master = null;
+  const startSound = () => {
+    const AC = window.AudioContext || window.webkitAudioContext;
+    if (!AC) { toast('sound is not supported here'); return false; }
+    ac = new AC(); master = ac.createGain(); master.gain.value = 0; master.connect(ac.destination);
+    const len = ac.sampleRate * 6, buf = ac.createBuffer(2, len, ac.sampleRate);
+    for (let ch = 0; ch < 2; ch++) { const d = buf.getChannelData(ch); let last = 0; for (let i = 0; i < len; i++) { const w = Math.random() * 2 - 1; last = (last + 0.02 * w) / 1.02; d[i] = last * 3.2; } }
+    const layer = (freq, lfoRate, depth, base) => {
+      const src = ac.createBufferSource(); src.buffer = buf; src.loop = true; src.playbackRate.value = rnd(0.9, 1.1);
+      const lp = ac.createBiquadFilter(); lp.type = 'lowpass'; lp.frequency.value = freq;
+      const g = ac.createGain(); g.gain.value = base;
+      const lfo = ac.createOscillator(); lfo.frequency.value = lfoRate; const lg = ac.createGain(); lg.gain.value = depth;
+      lfo.connect(lg); lg.connect(g.gain); src.connect(lp); lp.connect(g); g.connect(master); src.start(); lfo.start();
+    };
+    layer(500, 0.08, 0.35, 0.45); layer(1400, 0.11, 0.18, 0.18);
+    return true;
+  };
+  snd.addEventListener('click', () => {
+    try {
+      const on = snd.getAttribute('aria-pressed') !== 'true';
+      if (on && !ac && !startSound()) return;
+      if (ac && ac.state === 'suspended') ac.resume();
+      master.gain.setTargetAtTime(on ? 0.32 : 0, ac.currentTime, 0.6);
+      snd.setAttribute('aria-pressed', String(on));
+      toast(on ? 'waves on' : 'waves off');
+    } catch (e) { toast('sound could not start'); }
+  });
+
+  // ---------- case studies ----------
+  const CASES = {
+    orion: { k: 'UW Autonomy, Robotics & Connectivity Lab · Jan 2026 – now', t: 'Project Orion',
+      p: 'Drones that rely on GPS drift off course when the signal drops out, which happens a lot in real environments.',
+      b: 'As software lead, I’m building a hybrid learning framework that helps a drone recognise where it is using event-based place recognition, neural feature descriptors and geometric checks. I also built pose-graph optimization pipelines that fuse event-camera and IMU odometry.',
+      r: 'The evaluation framework I set up is now used by graduate teams, benchmarked against state-of-the-art localization systems.',
+      tags: 'Robotics · Computer vision · Localization' },
+    kpmg: { k: 'KPMG × Break Through Tech · Aug 2026 – now', t: 'Research that cites its sources',
+      p: 'Enterprise teams need fast, trustworthy summaries of dense research papers, with clear sources rather than confident guesses.',
+      b: 'I’m building an end-to-end retrieval pipeline with Hugging Face and vector embeddings that indexes and queries a corpus of arXiv papers and writes summaries with citations.',
+      r: 'I’m also designing the evaluation framework (Precision@K, Recall@K and faithfulness scoring) that drives model improvements across a 12-week sprint cycle.',
+      tags: 'RAG · Vector search · Evaluation' },
+    bio: { k: 'Biovision Research · Jun 2024 – Dec 2025', t: 'Founder & technical lead',
+      p: 'Early warning signs for serious conditions are easy to miss without the right tools.',
+      b: 'I founded a small health-tech research effort. I shipped an endometrial cancer risk prediction app grounded in 150+ peer-reviewed studies, and built DermaVision, a computer-vision lesion analyzer that implements the ABCDE melanoma framework across five independently testable algorithms.',
+      r: 'DermaVision reached 93% accuracy across 10,000 images.',
+      tags: 'Computer vision · Health · Product', link: '' },
+    codesage: { k: 'Side project · Jul 2026', t: 'CodeSage',
+      p: 'Most AI coding assistants only see the file in front of them, not how the whole repository fits together.',
+      b: 'A self-hosted, repository-aware assistant: Tree-sitter splits code along function and class boundaries, OpenAI embeddings and Qdrant power search, and a LangGraph agent handles streaming chat, automated PR review and bug or refactor detection.',
+      r: 'A full-stack system built on async FastAPI, PostgreSQL, Redis, React with TypeScript, and Docker Compose.',
+      tags: 'Python · TypeScript · RAG · Agents', link: 'https://github.com/arushi-a1/codesage' },
+    pulse: { k: 'Side project · Jun 2026', t: 'Pulse',
+      p: 'IoT traffic arrives in bursts, and a system that writes every event straight to the database falls over during spikes.',
+      b: 'An asynchronous event pipeline on AWS (SQS, ECS/Fargate, S3, RDS and Redis) that decouples ingestion from storage so each side scales on its own, with idempotent workers, retries with backoff, dead-letter queues, request tracing and least-privilege IAM.',
+      r: 'Validated with 19 integration tests and Locust load tests: 38.4 requests per second at 50 concurrent users with zero errors.',
+      tags: 'AWS · Distributed systems · Python', link: 'https://github.com/arushi-a1/pulse' },
+    atlas: { k: 'Side project · Mar 2026', t: 'Atlas Search',
+      p: 'I wanted to understand how search engines actually work, all the way down.',
+      b: 'A concurrent search engine written from scratch in C++: a multi-threaded HTTP server, a politeness-aware breadth-first crawler, and a thread-safe inverted index with BM25 ranking and phrase search.',
+      r: 'Kept reliable with an 18-test suite and a CI/CD pipeline that catches integration failures before merge.',
+      tags: 'C++ · Concurrency · Information retrieval', link: 'https://github.com/arushi-a1/atlas-search' }
+  };
+  const dlg = $('case');
+  const el = (tag, text) => { const n = document.createElement(tag); n.textContent = text; return n; };
+  const openCase = (key) => {
+    const c = CASES[key]; if (!c || !dlg.showModal) return;
+    $('caseK').textContent = c.k; $('caseTitle').textContent = c.t; $('caseTags').textContent = c.tags;
+    const b = $('caseBody'); b.textContent = '';
+    b.append(el('h4', 'The problem'), el('p', c.p), el('h4', 'What I built'), el('p', c.b), el('h4', 'Result'), el('p', c.r));
+    const go = $('caseGo');
+    if (c.link) { go.href = c.link; go.hidden = false; } else go.hidden = true;
+    pv.classList.remove('on'); pvOn = false;
+    dlg.showModal(); if (lenis) lenis.stop();
+  };
+  dlg.addEventListener('close', () => { if (lenis) lenis.start(); });
+  dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+  $('caseX').addEventListener('click', () => dlg.close());
+  document.querySelectorAll('button.item[data-pv]').forEach((b) => b.addEventListener('click', () => openCase(b.dataset.pv)));
+
+  // ---------- buttons lean gently toward the pointer ----------
+  if (fineP && !reduce) document.querySelectorAll('.links2 a, .copy').forEach((b) => {
+    b.addEventListener('pointermove', (e) => { const r = b.getBoundingClientRect(); const dx = (e.clientX - r.left - r.width / 2) / r.width, dy = (e.clientY - r.top - r.height / 2) / r.height; b.style.transform = `translate(${(dx * 10).toFixed(1)}px, ${(dy * 8).toFixed(1)}px)`; });
+    b.addEventListener('pointerleave', () => { b.style.transform = ''; });
+  });
+
+  // ---------- one loop for the whole layer ----------
+  const loop = () => {
+    if (fineP && !reduce) {
+      if (pvOn) {
+        const x = Math.min(innerWidth - 260, tx + 28), y = Math.min(innerHeight - 220, ty + 24);
+        pv.style.left = `${x}px`; pv.style.top = `${y}px`;
+      }
+      leanTick();
+    }
+    wordsTick();
+    requestAnimationFrame(loop);
+  };
+  requestAnimationFrame(loop);
+}
+</script>
+</body>
+</html>
