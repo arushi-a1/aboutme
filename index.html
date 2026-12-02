@@ -268,8 +268,7 @@ button.item:hover .more{transform:rotate(90deg);color:var(--acc)}
       <div class="frame" id="frame" aria-hidden="true"><svg id="scal"></svg><img src="main.jpg" srcset="main-1200.webp 1200w, main.webp 2000w" sizes="(max-width: 820px) 90vw, 45vw" alt="" loading="lazy" onerror="if(this.srcset){this.removeAttribute('srcset');this.src='main.jpg'}"></div>
       <div class="aboutme" id="aboutme">
         <p class="ab-k serif">about me</p>
-        <!-- ABOUT ME: replace the paragraph below with your own 2–4 sentences -->
-        <p class="ab-t" data-words>Write two to four sentences about yourself here: what you love, what drives you, and what you’re up to right now.</p>
+        <p class="ab-t" data-words>I’m a computer scientist by training, but I'm endlessly curious about the things that make us human. I love building things that matter, whether that’s exploring the intersection of AI and robotics, mentoring aspiring researchers, or finding ways to make technology more accessible. Outside of code, I’m drawn to dance, philosophy, and the little contradictions that make life interesting. I’m happiest somewhere between a big idea and the messy, exciting process of bringing it to life.</p>
       </div>
       <span id="about" class="anchor" aria-hidden="true"></span>
     </div>
@@ -286,7 +285,7 @@ button.item:hover .more{transform:rotate(90deg);color:var(--acc)}
       <p class="sub rise">Things I’ve built</p>
       <div class="list">
         <button type="button" class="item rise" data-pv="codesage"><b>CodeSage</b><em>Jul 2026</em><span>AI coding assistant</span><i class="more" aria-hidden="true">+</i></button>
-        <button type="button" class="item rise" data-pv="pulse"><b>Pulse</b><em>Jun 2026</em><span>Event pipeline on AWS</span><i class="more" aria-hidden="true">+</i></button>
+        <button type="button" class="item rise" data-pv="pulse"><b>Pulse</b><em>Jun 2026</em><span>Async event pipeline</span><i class="more" aria-hidden="true">+</i></button>
         <button type="button" class="item rise" data-pv="atlas"><b>Atlas Search</b><em>Mar 2026</em><span>Search engine in C++</span><i class="more" aria-hidden="true">+</i></button>
       </div>
       <p class="also rise">More on <a href="https://linkedin.com/in/arush1agarwal">LinkedIn</a>.</p>
@@ -649,6 +648,11 @@ void main(){
   $('#posts').innerHTML = POSTS.length
     ? POSTS.map((p) => `<a class="post" href="${esc(p.href || '#thoughts')}"><b>${esc(p.title)}</b><em>${esc(p.date || '')}</em><span>${esc(p.blurb || '')}</span></a>`).join('')
     : '<div class="empty"><span class="serif">First one’s brewing.</span>Check back soon.</div>';
+  // Unfinished sections stay out of the way until they have real content:
+  // the thoughts link shows once POSTS has an entry, and "off the clock"
+  // shows once every print has a real photo instead of a .ph placeholder.
+  if (!POSTS.length) $('#nThoughts').style.display = 'none';
+  if (document.querySelector('#prints .ph')) { $('#prints').style.display = 'none'; $('#nOff').style.display = 'none'; }
 
   const route = () => {
     const h = location.hash.slice(1);
@@ -879,7 +883,7 @@ void main(){
     pulse: '<svg viewBox="0 0 120 96"><path d="M6 52h22l8-22 12 44 10-30 6 8h50"/><rect x="18" y="74" width="14" height="10" rx="2" class="dash"/><rect x="40" y="74" width="14" height="10" rx="2" class="dash"/><rect x="62" y="74" width="14" height="10" rx="2" class="dash"/></svg>',
     atlas: '<svg viewBox="0 0 120 96"><circle cx="50" cy="42" r="22"/><path d="M66 58l22 22"/><path d="M40 36h20M40 46h14" class="dash"/></svg>'
   };
-  const LABEL = { orion: 'Project Orion · drone navigation without GPS', kpmg: 'RAG pipeline · cited research summaries', bio: 'DermaVision · 93% accuracy on 10k images', codesage: 'Repo-aware AI coding assistant', pulse: 'Async event pipeline on AWS', atlas: 'Crawler, index and BM25 ranking in C++' };
+  const LABEL = { orion: 'Project Orion · drone navigation without GPS', kpmg: 'RAG pipeline · cited research summaries', bio: 'DermaVision · 93% accuracy on 10k images', codesage: 'Repo-aware AI coding assistant', pulse: 'SQS pipeline · zero lost events under load', atlas: 'Crawler, index and BM25 ranking in C++' };
   const pv = $('pv'), pvA = $('pvA'), pvT = $('pvT');
   let pvOn = false;
   const GL = 'abcdefghijklmnopqrstuvwxyz<>/{}=+*#';
@@ -957,18 +961,18 @@ void main(){
       tags: 'Computer vision · Health · Product', link: '' },
     codesage: { k: 'Side project · Jul 2026', t: 'CodeSage',
       p: 'Most AI coding assistants only see the file in front of them, not how the whole repository fits together.',
-      b: 'A self-hosted, repository-aware assistant: Tree-sitter splits code along function and class boundaries, OpenAI embeddings and Qdrant power search, and a LangGraph agent handles streaming chat, automated PR review and bug or refactor detection.',
-      r: 'A full-stack system built on async FastAPI, PostgreSQL, Redis, React with TypeScript, and Docker Compose.',
-      tags: 'Python · TypeScript · RAG · Agents', link: 'https://github.com/arushi-a1/codesage' },
+      b: 'A self-hosted, repository-aware assistant: Tree-sitter splits code into one chunk per function and method, embeddings in Qdrant power search, and a LangGraph agent handles streaming chat, automated PR review and bug or refactor detection. It runs on any OpenAI-compatible model API, including Gemini.',
+      r: 'I built a 349-query retrieval benchmark and used it to redesign chunking: the right function now lands in the top five results 93% of the time, up from 71% with fixed-size chunks.',
+      tags: 'Python · FastAPI · React · TypeScript · RAG · Agents', link: 'https://github.com/arushi-a1/codesage' },
     pulse: { k: 'Side project · Jun 2026', t: 'Pulse',
       p: 'IoT traffic arrives in bursts, and a system that writes every event straight to the database falls over during spikes.',
-      b: 'An asynchronous event pipeline on AWS (SQS, ECS/Fargate, S3, RDS and Redis) that decouples ingestion from storage so each side scales on its own, with idempotent workers, retries with backoff, dead-letter queues, request tracing and least-privilege IAM.',
-      r: 'Validated with 19 integration tests and Locust load tests: 38.4 requests per second at 50 concurrent users with zero errors.',
+      b: 'An asynchronous event pipeline (FastAPI, SQS, S3, PostgreSQL and Redis) that decouples ingestion from storage so each side scales on its own, with idempotent workers, retries with backoff, dead-letter queues and request tracing. The AWS deployment (ECS/Fargate, RDS, least-privilege IAM) is defined in Terraform.',
+      r: 'Load-tested with Locust at 100 concurrent users: about 500 events per second at 61 ms p95 with zero errors. When traffic outran the workers, a 17,500-message backlog built up and drained in 50 seconds, and not a single event was lost.',
       tags: 'AWS · Distributed systems · Python', link: 'https://github.com/arushi-a1/pulse' },
     atlas: { k: 'Side project · Mar 2026', t: 'Atlas Search',
       p: 'I wanted to understand how search engines actually work, all the way down.',
       b: 'A concurrent search engine written from scratch in C++: a multi-threaded HTTP server, a politeness-aware breadth-first crawler, and a thread-safe inverted index with BM25 ranking and phrase search.',
-      r: 'Kept reliable with an 18-test suite and a CI/CD pipeline that catches integration failures before merge.',
+      r: 'Its ranking matches the standard BM25 baseline on the BEIR TREC-COVID benchmark (nDCG@10 0.596). Removing lock contention in the ranker made it 42× faster: 920 queries per second at 22 ms p95 over 129,000 documents.',
       tags: 'C++ · Concurrency · Information retrieval', link: 'https://github.com/arushi-a1/atlas-search' }
   };
   const dlg = $('case');
